@@ -1,0 +1,11 @@
+node_modules
+dist
+stats.html
+*.local
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+*.log
+*.md
+.husky
+.workbuddy
